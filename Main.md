@@ -1,7 +1,8 @@
 
 ## 1. Build Backend (SpringBoot Restful Controller)
 ### - Download and Launch Sprint Tools Suite (STS)
-             [Initial Setup](https://github.com/farid809/NGScope-1/wiki/Initial-Setup)
+
+[Initial Setup](https://github.com/farid809/NGScope-1/wiki/Initial-Setup)
 
 ### - Initialize a web Project using start.spring.io.
              [Initial Setup](https://github.com/farid809/NGScope-1/wiki/Initial-Setup)
