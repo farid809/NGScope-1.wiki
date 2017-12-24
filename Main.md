@@ -7,3 +7,5 @@
 
 
 ## 2. Build Front End (Angular 4 Modules)
+
+## 3. Build Persistency using Java Persistency API (JPA+Hibernate) 
